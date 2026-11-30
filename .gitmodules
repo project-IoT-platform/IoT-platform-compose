@@ -1,0 +1,12 @@
+[submodule "IoT-core"]
+	path = IoT-core
+	url = https://github.com/project-IoT-platform/IoT-core.git
+[submodule "Notification-Service"]
+	path = Notification-Service
+	url = https://github.com/project-IoT-platform/notification-service.git
+[submodule "HTTP-adapter"]
+	path = HTTP-adapter
+	url = https://github.com/project-IoT-platform/HTTP-adapter.git
+[submodule "IoT-front"]
+	path = IoT-front
+	url = https://github.com/project-IoT-platform/IoT-front.git
