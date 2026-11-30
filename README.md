@@ -151,6 +151,33 @@ docker compose start
 docker compose up -d --build
 ```
 
+Сборка образа отдельного сервиса:
+
+```bash
+docker compose build front
+```
+
+Перезапуск отдельного сервиса без пересборки:
+
+```bash
+docker compose restart front
+```
+
+Пересборка образа и пересоздание отдельного контейнера:
+
+```bash
+docker compose up -d --build --no-deps front
+```
+
+Вместо `front` можно указать название другого сервиса: `core`, `notification` или `adapter`.
+
+Обновление сабмодулей до версий, зафиксированных в репозитории:
+
+```bash
+git pull
+git submodule update --init --recursive
+```
+
 Удаление контейнеров с сохранением данных:
 
 ```bash
