@@ -69,6 +69,7 @@ services:
       SMTP_FROM: ${SMTP_FROM}
       SMTP_FROM_NAME: ${SMTP_FROM_NAME}
       SMTP_SECURITY: ${SMTP_SECURITY}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
     depends_on:
       core:
         condition: service_started
